@@ -12,7 +12,7 @@ These are the most popular— they may be packaged as POST requests with the p
 * POST: create a new resource. POST requests usually carry a payload that specifies the data for the new resource.
 * PUT: update an existing resource. The payload may contain the updated data for the resource.
 * DELETE: delete an existing resource.
-
+------------------
 ##E.g — in the server.js module:
 
 *// Create task shell — application route
