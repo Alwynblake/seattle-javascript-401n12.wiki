@@ -1,6 +1,6 @@
-Class 7 - Express 
+# Class 7 - Express 
 ##Sample Code:
-##Basic Server Setup
+*##Basic Server Setup
 *
 //Basic Connection to DB:
 * const pg = require ('pg');
