@@ -2,7 +2,7 @@
 ##Sample Code:
 *
 ### Basic Server Setup
-*
+------
 //Basic Connection to DB:
 * const pg = require ('pg');
 * require ('dotenv').config();
