@@ -1,6 +1,6 @@
 # Class 7 - Express 
-##Sample Code:
-*
+* Sample Code:
+
 ### Basic Server Setup
 ------
 //Basic Connection to DB:
