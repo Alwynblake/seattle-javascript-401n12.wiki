@@ -13,7 +13,7 @@
 *Easy to Upgrade: Can be easily upgraded to newer version, or to an enterprise edition.
 *Wide platform support: It supports a wide range of platforms including Linux and Windows
 *Scalability: Although the scalability of this database is not cost effective as MySQL server, but the solution is very reliable, secure, easily manageable and productive.
-NoSQL Database Examples:
+NoSQL Database Example:
 
 ## MongoDB:
  MongoDB stores data in JSON like documents. It is non-relational database with dynamic schema.
