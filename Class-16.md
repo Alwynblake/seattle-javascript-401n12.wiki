@@ -14,7 +14,7 @@
 ##Reference:
 https://medium.com/technoetics/node-js-event-emitter-explained-d4f7fd141a1a
 ###
-——————
+
 ##Event-Driven Programming makes use of the following concepts:
 
 *An Event Handler is a callback function that will be called when an event is triggered.
