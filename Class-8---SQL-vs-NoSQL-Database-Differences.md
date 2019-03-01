@@ -15,7 +15,7 @@
 *Scalability: Although the scalability of this database is not cost effective as MySQL server, but the solution is very reliable, secure, easily manageable and productive.
 NoSQL Database Examples:
 
-##MongoDB
+## MongoDB:
  MongoDB stores data in JSON like documents. It is non-relational database with dynamic schema.
 MongoDB benefits and strengths:
 *Speed: For simple queries, it gives good performance, as all the related data are in single document which eliminates the join operations.
