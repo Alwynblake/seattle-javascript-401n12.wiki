@@ -11,7 +11,7 @@
 ## The User: "Resource Owner"
 * The resource owner is the person who is giving access to some portion of their account.
 
-## _**Creating a web server app**_
+## _**Creating a web server app:**_
 * redirect URIs - will only redirect users to a registered URI to protect users
 * client ID and secret - client ID is public and used to build login URLs or included in JS source code. secret must be kept confidential.
 ## Authorization
