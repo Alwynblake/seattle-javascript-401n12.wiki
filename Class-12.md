@@ -19,25 +19,25 @@
 * end result is always to gain an access token
 
 1.	create a login link sending user to: 
-### `https://authorization-server.com/auth?response_type=code& client_id=CLIENT_ID&redirect_uri=REDIRECT_URI&scope=photos&state=1234zyx`
+* `https://authorization-server.com/auth?response_type=code& client_id=CLIENT_ID&redirect_uri=REDIRECT_URI&scope=photos&state=1234zyx`
 
 2.	when user clicks the prompt `allow`, the service redirects the user back to your site with an auth code:
-`https://example-app.com/cb?code=AUTH_CODE_HERE&state=1234zyx`
+* `https://example-app.com/cb?code=AUTH_CODE_HERE&state=1234zyx`
 
 3.	server exchanges auth code for an access token:
-`POST https://api.authorization-server.com/token`
-`  grant_type=authorization_code&`
-`  code=AUTH_CODE_HERE&`
-`  redirect_uri=REDIRECT_URI&`
-`  client_id=CLIENT_ID&`
-`  client_secret=CLIENT_SECRET`
+* `POST https://api.authorization-server.com/token`
+* `  grant_type=authorization_code&`
+* `  code=AUTH_CODE_HERE&`
+* `  redirect_uri=REDIRECT_URI&`
+* `  client_id=CLIENT_ID&`
+* `  client_secret=CLIENT_SECRET`
 
 4.	server replies with an access token and expiration time:
-`{
-  "access_token":"RsT5OjbzRn430zqMLgV3Ia",
-  "expires_in":3600
-}`
+* `{
+*  "access_token":"RsT5OjbzRn430zqMLgV3Ia",
+*  "expires_in":3600
+* }`
 5.	Or, an error:
-`{
-  "error":"invalid_request"
-}`
+* `{
+*  "error":"invalid_request"
+* }`
