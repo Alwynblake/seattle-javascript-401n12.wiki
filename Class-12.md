@@ -19,7 +19,7 @@
 * end result is always to gain an access token
 
 1.	create a login link sending user to: 
-# `https://authorization-server.com/auth?response_type=code& client_id=CLIENT_ID&redirect_uri=REDIRECT_URI&scope=photos&state=1234zyx`
+### `https://authorization-server.com/auth?response_type=code& client_id=CLIENT_ID&redirect_uri=REDIRECT_URI&scope=photos&state=1234zyx`
 
 2.	when user clicks the prompt `allow`, the service redirects the user back to your site with an auth code:
 `https://example-app.com/cb?code=AUTH_CODE_HERE&state=1234zyx`
