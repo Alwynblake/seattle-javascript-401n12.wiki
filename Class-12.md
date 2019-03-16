@@ -1,4 +1,4 @@
-### Roles
+## Roles
 ## The Third-Party Application: "Client"
 * The client is the application that is attempting to get access to the user's account. It needs to get permission from the user before it can do so.
 
