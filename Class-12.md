@@ -1,4 +1,4 @@
-## Roles
+## _Roles_
 ## The Third-Party Application: "Client"
 * The client is the application that is attempting to get access to the user's account. It needs to get permission from the user before it can do so.
 
@@ -11,7 +11,7 @@
 ## The User: "Resource Owner"
 * The resource owner is the person who is giving access to some portion of their account.
 
-## Creating a web server app
+## _**Creating a web server app**_
 * redirect URIs - will only redirect users to a registered URI to protect users
 * client ID and secret - client ID is public and used to build login URLs or included in JS source code. secret must be kept confidential.
 ## Authorization
