@@ -33,11 +33,11 @@
 * `  client_secret=CLIENT_SECRET`
 
 4.	server replies with an access token and expiration time:
-* `{
-*  "access_token":"RsT5OjbzRn430zqMLgV3Ia",
-*  "expires_in":3600
-* }`
+* `{`
+* ` "access_token":"RsT5OjbzRn430zqMLgV3Ia",`
+* ` "expires_in":3600`
+* `}`
 5.	Or, an error:
-* `{
-*  "error":"invalid_request"
-* }`
+* `{`
+* ` "error":"invalid_request"`
+* `}`
