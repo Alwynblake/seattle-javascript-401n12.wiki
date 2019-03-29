@@ -9,4 +9,4 @@
 4.	Right Child - The node that is positioned to the right of the root
 5.	Edge - The edge in a tree is the link between two nodes
 6.	Leaf - A leaf is the node that does not contain either a left child or a right child node.
-7.	Height - The height of a tree is determined by the number of edges from the root to the bottommost node. This is what a tree looks like:
+7.	Height - The height of a tree is determined by the number of edges from the root to the bottommost node. 
