@@ -13,3 +13,5 @@ https://redux.js.org/introduction/motivation
 ### Core Concepts
 https://redux.js.org/introduction/core-concepts
 
+### Usage with React
+https://redux.js.org/basics/usage-with-react
