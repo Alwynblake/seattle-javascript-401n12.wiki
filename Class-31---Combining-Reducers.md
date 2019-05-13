@@ -7,9 +7,9 @@ https://redux.js.org/api/combinereducers
 * The resulting reducer calls every child reducer, and gathers their results into a single state object. The state produced by combineReducers() namespaces the states of each reducer under their keys as passed to combineReducers()
 
 * Example:
->* rootReducer = combineReducers({potato: potatoReducer, tomato: tomatoReducer})
-> // This would produce the following state object
-> {
+> * rootReducer = combineReducers({potato: potatoReducer, tomato: tomatoReducer})
+> * // This would produce the following state object
+> * {
 >    potato: {
 >     // ... potatoes, and other state managed by the potatoReducer ...
 >   },
