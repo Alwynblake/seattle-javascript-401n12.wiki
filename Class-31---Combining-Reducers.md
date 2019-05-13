@@ -5,9 +5,9 @@ https://redux.js.org/api/combinereducers
 * The combineReducers helper function turns an object whose values are different reducing functions into a single reducing function you can pass to createStore.
 
 * Example:
-## rootReducer = combineReducers({potato: potatoReducer, tomato: tomatoReducer})
-## // This would produce the following state object
-## {
+> rootReducer = combineReducers({potato: potatoReducer, tomato: tomatoReducer})
+> // This would produce the following state object
+> {
 ##   potato: {
 ##    // ... potatoes, and other state managed by the potatoReducer ...
 ##  },
