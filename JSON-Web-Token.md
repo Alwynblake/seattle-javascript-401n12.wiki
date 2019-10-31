@@ -16,6 +16,7 @@
 2.	Payload
 3.	Signature
 •	Therefore, a JWT typically looks like the following.
+
 ` xxxxx.yyyyy.zzzzz`
 
 * **Header**
