@@ -16,7 +16,7 @@
 2.	Payload
 3.	Signature
 •	Therefore, a JWT typically looks like the following.
-> xxxxx.yyyyy.zzzzz
+` xxxxx.yyyyy.zzzzz`
 
 * **Header**
 *	The header typically consists of two parts: the type of the token, which is JWT, and the signing algorithm being used.
@@ -33,7 +33,9 @@
 
 •	This can be, in certain cases, a stateless authorization mechanism. The server's protected routes will check for a valid JWT in the Authorization header, and if it's present, the user will be allowed to access protected resources. If the JWT contains the necessary data, the need to query the database for certain operations may be reduced, though this may not always be the case.
 `1.	The application or client requests authorization to the authorization server. This is performed through one of the different authorization flows. For example, a typical OpenID Connect compliant web application will go through the /oauth/authorize endpoint using the authorization code flow.
+
 2.	When the authorization is granted, the authorization server returns an access token to the application.
+
 3.	The application uses the access token to access a protected resource (like an API).`
 
 
